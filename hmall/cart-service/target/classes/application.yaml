@@ -1,0 +1,29 @@
+server:
+  port: 8082
+feign:
+  okhttp:
+    enable: true
+hm:
+  db:
+    database: hm-cart
+  swagger:
+    title: "黑马商城购物车服务接口文档"
+    package: com.hm.cart.controller
+spring:
+  cloud:
+    sentinel:
+      transport:
+        dashboard: localhost:8090 #sentinel控制台地址
+      http-method-specify: true
+  datasource:
+    url: jdbc:mysql://${hm.db.host:127.0.0.1}:${hm.db.prot:3306}/${hm.db.database}?useUnicode=true&characterEncoding=UTF-8&autoReconnect=true&serverTimezone=Asia/Shanghai
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: ${hm.db.un:root}
+    password: ${hm.db.pw:123456}
+mybatis-plus:
+  configuration:
+    default-enum-type-handler: com.baomidou.mybatisplus.core.handlers.MybatisEnumTypeHandler
+  global-config:
+    db-config:
+      update-strategy: not_null
+      id-type: auto

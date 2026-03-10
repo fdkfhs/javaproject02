@@ -1,0 +1,25 @@
+03:29:36:888  INFO 27160 --- [nacos-grpc-client-executor-1752] com.alibaba.nacos.common.remote.client   : [9ee95a84-05b0-4f3f-974d-8c72cbb192c2] Receive server push request, request = ClientDetectionRequest, requestId = 93
+03:29:36:907  INFO 27160 --- [nacos-grpc-client-executor-1752] com.alibaba.nacos.common.remote.client   : [9ee95a84-05b0-4f3f-974d-8c72cbb192c2] Ack server push request, request = ClientDetectionRequest, requestId = 93
+03:29:38:508  WARN 27160 --- [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h29s844ms963µs900ns).
+12:47:51:029  INFO 27160 --- [nacos-grpc-client-executor-1756] com.alibaba.nacos.common.remote.client   : [9ee95a84-05b0-4f3f-974d-8c72cbb192c2] Receive server push request, request = ClientDetectionRequest, requestId = 100
+12:47:51:044  INFO 27160 --- [nacos-grpc-client-executor-1756] com.alibaba.nacos.common.remote.client   : [9ee95a84-05b0-4f3f-974d-8c72cbb192c2] Ack server push request, request = ClientDetectionRequest, requestId = 100
+12:48:07:287  WARN 27160 --- [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9h18m31s299ms442µs500ns).
+14:13:36:975  INFO 27160 --- [nacos-grpc-client-executor-2632] com.alibaba.nacos.common.remote.client   : [9ee95a84-05b0-4f3f-974d-8c72cbb192c2] Receive server push request, request = ClientDetectionRequest, requestId = 106
+14:13:36:976  INFO 27160 --- [nacos-grpc-client-executor-2632] com.alibaba.nacos.common.remote.client   : [9ee95a84-05b0-4f3f-974d-8c72cbb192c2] Ack server push request, request = ClientDetectionRequest, requestId = 106
+14:13:49:815  WARN 27160 --- [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m11s377ms234µs800ns).
+15:30:09:721  WARN 27160 --- [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m49s62ms574µs500ns).
+15:30:10:222  INFO 27160 --- [nacos-grpc-client-executor-3391] com.alibaba.nacos.common.remote.client   : [9ee95a84-05b0-4f3f-974d-8c72cbb192c2] Receive server push request, request = ClientDetectionRequest, requestId = 113
+15:30:10:229  INFO 27160 --- [nacos-grpc-client-executor-3391] com.alibaba.nacos.common.remote.client   : [9ee95a84-05b0-4f3f-974d-8c72cbb192c2] Ack server push request, request = ClientDetectionRequest, requestId = 113
+16:50:27:700  WARN 27160 --- [Thread-7] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+16:50:27:700  WARN 27160 --- [Thread-4] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+16:50:27:704  WARN 27160 --- [Thread-4] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+16:50:27:709  WARN 27160 --- [Thread-7] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+16:50:28:084  INFO 27160 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+16:50:28:087  INFO 27160 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+16:50:28:418  INFO 27160 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+16:50:28:419  INFO 27160 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@7bb76828[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+16:50:28:419  INFO 27160 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1768572286976_127.0.0.1_50777
+16:50:28:420  INFO 27160 --- [nacos-grpc-client-executor-4357] c.a.n.c.remote.client.grpc.GrpcClient    : [1768572286976_127.0.0.1_50777]Ignore complete event,isRunning:false,isAbandon=false
+16:50:28:431  INFO 27160 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@6705a7d5[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 4358]
+16:50:28:440  INFO 27160 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+16:50:28:451  INFO 27160 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
